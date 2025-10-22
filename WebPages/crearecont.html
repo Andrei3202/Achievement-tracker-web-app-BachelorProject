@@ -1,0 +1,35 @@
+<html>
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="stylelogin.css">
+</head>
+<body>
+        <br>
+        <br>
+        <h1>
+            Introducere date
+        </h1>
+        <br>
+        <br>
+        <br>
+        <br>
+    <form action="http://localhost:8888/crearecont.php" method="post">
+        <label id="Mesaj" for="email"></label>
+            <p>Username:
+        <input name="username" type="text"></p><br>
+            <p>email:
+            <input name="email" type="text"></p> <br>
+            <p>password:
+            <input name="password" type="password"></p> <br>
+            <br>
+            <input type="submit" value="Creeaza cont">
+    </form>
+<script>
+    const urlParams = new URLSearchParams(window.location.search);
+    const Mesajnou = urlParams.get("Mesajnou")
+    if (Mesajnou) {
+      document.getElementById("Mesaj").innerText = Mesajnou;
+    }
+</script>
+</body>
+</html>
